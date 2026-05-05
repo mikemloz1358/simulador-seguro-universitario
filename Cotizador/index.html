@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio | Centro Universitario de Seguros</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-strip">
+    <div class="top-strip-inner">
+      <span>Centro Universitario de Seguros · Simulador académico</span>
+      <span>Actuaría · Protección · Educación financiera</span>
+    </div>
+  </div>
+
+  <main class="page-shell">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="index.html" aria-label="Inicio">
+        <div class="brand-symbol" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img">
+            <defs>
+              <linearGradient id="heartGradient" x1="10" y1="10" x2="56" y2="54" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#002e6d"/>
+                <stop offset="52%" stop-color="#0057a8"/>
+                <stop offset="100%" stop-color="#d80d2f"/>
+              </linearGradient>
+            </defs>
+            <path d="M32 53s-21-12.8-21-28.5C11 16.5 16.4 11 23.7 11c4.2 0 7.4 2 9.3 5.1C34.9 13 38.1 11 42.3 11 49.6 11 55 16.5 55 24.5 55 40.2 32 53 32 53Z" fill="url(#heartGradient)"/>
+            <path d="M17 33h8l4-8 7 16 5-10h7" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <strong>Centro Universitario de Seguros</strong>
+          <span>Simulador de seguro</span>
+        </div>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="calculos.html">Cálculos</a>
+        <a href="contrato.html">Contrato</a>
+        <a href="novedades.html">Novedades</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <article class="hero-main">
+        <div class="info-carousel" aria-label="Información destacada del simulador">
+          <div class="carousel-track">
+            <article class="carousel-card featured-slide">
+              <div class="slide-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64">
+                  <defs>
+                    <linearGradient id="slideHeart" x1="10" y1="10" x2="56" y2="54" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#ffffff"/>
+                      <stop offset="100%" stop-color="#dbeafe"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M32 53s-21-12.8-21-28.5C11 16.5 16.4 11 23.7 11c4.2 0 7.4 2 9.3 5.1C34.9 13 38.1 11 42.3 11 49.6 11 55 16.5 55 24.5 55 40.2 32 53 32 53Z" fill="url(#slideHeart)"/>
+                  <path d="M17 33h8l4-8 7 16 5-10h7" fill="none" stroke="#d80d2f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="carousel-label">01 · Introducción</span>
+              <h1>Centro Universitario de Seguros.</h1>
+              <p>Un simulador académico para entender, cotizar y explicar productos de seguros desde una mirada actuarial clara.</p>
+              <a class="carousel-link" href="productos.html">Conocer el simulador →</a>
+            </article>
+
+            <article class="carousel-card">
+              <span class="carousel-label">02 · Producto destacado</span>
+              <h2>Seguro Básico de Vida.</h2>
+              <p>Protección por fallecimiento a 5 años con sumas aseguradas de $100,000, $200,000 y $300,000 MXN.</p>
+              <a class="carousel-link" href="seguro-basico.html">Cotizar producto →</a>
+            </article>
+
+            <article class="carousel-card">
+              <span class="carousel-label">03 · Próximo producto</span>
+              <h2>PPR / Retiro.</h2>
+              <p>Proyección de ahorro con aportaciones, plazo, rendimiento esperado y valor futuro acumulado.</p>
+              <a class="carousel-link" href="productos.html">Ver avance →</a>
+            </article>
+
+            <article class="carousel-card">
+              <span class="carousel-label">04 · Próximo producto</span>
+              <h2>Seguro Dotal.</h2>
+              <p>Un producto que combina protección por fallecimiento y beneficio por supervivencia al final del plazo.</p>
+              <a class="carousel-link" href="productos.html">Explorar producto →</a>
+            </article>
+
+            <article class="carousel-card">
+              <span class="carousel-label">05 · Novedades</span>
+              <h2>Nuevos módulos actuariales.</h2>
+              <p>Próximamente se integrarán vida entera, rentas vitalicias, reservas y paneles técnicos de cálculo.</p>
+              <a class="carousel-link" href="novedades.html">Ver novedades →</a>
+            </article>
+          </div>
+
+          <div class="carousel-dots" aria-hidden="true">
+            <span class="active"></span><span></span><span></span><span></span><span></span>
+          </div>
+
+          <div class="carousel-controls" aria-label="Controles del carrusel">
+            <button class="carousel-button" type="button" id="prevSlide" aria-label="Información anterior">‹</button>
+            <button class="carousel-button" type="button" id="nextSlide" aria-label="Información siguiente">›</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section system-summary">
+      <div class="section-title">
+        <div>
+          <h2>¿Cómo funciona el simulador?</h2>
+          <p>El sistema guía al usuario desde la selección de un producto hasta la comprensión de su cálculo y documentación.</p>
+        </div>
+      </div>
+
+      <div class="summary-grid">
+        <article class="summary-card">
+          <span>01</span>
+          <h3>Elige un producto</h3>
+          <p>Consulta el catálogo y selecciona el tipo de seguro o servicio actuarial que deseas analizar.</p>
+        </article>
+        <article class="summary-card">
+          <span>02</span>
+          <h3>Captura datos</h3>
+          <p>Ingresa las variables necesarias según el producto: edad, plazo, cobertura, aportación o suma asegurada.</p>
+        </article>
+        <article class="summary-card">
+          <span>03</span>
+          <h3>Revisa resultados</h3>
+          <p>El sistema muestra resultados, supuestos y una ruta de cálculo para interpretar la cotización.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Proyecto académico · Simulador de seguro · Contacto: seguros@universitario.edu · Instagram: @simulador.seguros · LinkedIn: Centro Universitario de Seguros</p>
+      <p>No representa un sitio oficial de Universidad La Salle ni una aseguradora autorizada. La identidad visual es únicamente una inspiración institucional para fines educativos.</p>
+    </footer>
+  </main>
+
+  <script>
+    const carouselTrack = document.querySelector('.carousel-track');
+    const carouselDots = document.querySelectorAll('.carousel-dots span');
+    const prevSlideButton = document.getElementById('prevSlide');
+    const nextSlideButton = document.getElementById('nextSlide');
+    const totalSlides = carouselDots.length;
+
+    let currentSlide = 0;
+    let carouselTimer;
+
+    function updateCarousel(index) {
+      currentSlide = (index + totalSlides) % totalSlides;
+      carouselTrack.style.setProperty('--slide-index', currentSlide);
+      carouselDots.forEach((dot, dotIndex) => {
+        dot.classList.toggle('active', dotIndex === currentSlide);
+      });
+    }
+
+    function startCarouselAutoplay() {
+      clearInterval(carouselTimer);
+      carouselTimer = setInterval(() => {
+        updateCarousel(currentSlide + 1);
+      }, 5000);
+    }
+
+    function moveCarousel(index) {
+      updateCarousel(index);
+      startCarouselAutoplay();
+    }
+
+    prevSlideButton.addEventListener('click', () => moveCarousel(currentSlide - 1));
+    nextSlideButton.addEventListener('click', () => moveCarousel(currentSlide + 1));
+
+    startCarouselAutoplay();
+  </script>
+</body>
+</html>
