@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  @apply bg-stone-950 text-stone-100 antialiased;
+  overscroll-behavior-y: none;
+}
+
+/* Zonas seguras del teléfono (notch y barra de gestos) */
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Render mínimo de markdown para el Tablero */
+.md-body {
+  @apply text-sm leading-relaxed text-stone-300;
+}
+.md-body h1 {
+  @apply mt-4 mb-2 text-lg font-bold text-stone-100;
+}
+.md-body h2 {
+  @apply mt-4 mb-2 text-base font-bold text-stone-100;
+}
+.md-body h3,
+.md-body h4 {
+  @apply mt-3 mb-1 text-sm font-semibold text-stone-200;
+}
+.md-body p {
+  @apply my-2;
+}
+.md-body ul,
+.md-body ol {
+  @apply my-2 space-y-1 pl-5;
+}
+.md-body ul {
+  @apply list-disc;
+}
+.md-body ol {
+  @apply list-decimal;
+}
+.md-body li::marker {
+  @apply text-amber-500/70;
+}
+.md-body strong {
+  @apply font-semibold text-stone-100;
+}
+.md-body a {
+  @apply text-amber-400 underline;
+}
+.md-body code {
+  @apply rounded bg-stone-800 px-1 py-0.5 font-mono text-xs text-amber-200;
+}
+.md-body pre {
+  @apply my-2 overflow-x-auto rounded-lg bg-stone-900 p-3;
+}
+.md-body pre code {
+  @apply bg-transparent p-0;
+}
+.md-body blockquote {
+  @apply my-2 border-l-2 border-amber-600/60 pl-3 text-stone-400;
+}
+.md-body hr {
+  @apply my-4 border-stone-800;
+}
+.md-body table {
+  @apply my-2 w-full text-xs;
+}
+.md-body th,
+.md-body td {
+  @apply border border-stone-800 px-2 py-1 text-left;
+}
+.md-body input[type="checkbox"] {
+  @apply mr-1 accent-amber-500;
+}
